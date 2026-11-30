@@ -51,11 +51,11 @@ Status Review
 		Insert_section MA._06_Antiphons__.sunday_.hypakoe End-Insert
 		Insert_section MA._06_Antiphons__.sunday_.antiphons End-Insert
 		Insert_section MA._06_Antiphons__.mode41_prokeimenon_.prokeimenon End-Insert
-		Insert_section MA._07_Gospel__.yes__.hierarch__.me End-Insert
+		Insert_section MA._07_Gospel__.yes__.priest__.me End-Insert
 		Insert_section MA._08_Supplication__.priest__.com End-Insert
 		Insert_section MA._11_Kontakion__.me1_ End-Insert
 		Insert_section SY.Synaxarion End-Insert
-		Insert_section MA._10_Canon__.ode9_intro__.hierarch End-Insert
+		Insert_section MA._10_Canon__.ode9_intro__.choir End-Insert
 		Insert_section MA._10_Canon__.magnificat__.modeofweek End-Insert
 		Insert_section CONS.MA_10_Canon__.ode9__.append__.resurrectional End-Insert
 		Insert_section CONS.MA_10_Canon__.ode9__.append__.feast_canon1 End-Insert
@@ -65,7 +65,7 @@ Status Review
 		Insert_section CONS.MA_12_Exaposteilarion__.feast End-Insert
 		Insert_section MA._12_Exaposteilarion__.append__.consecration End-Insert
 		Insert_section CONS.MA_12_Exaposteilarion__.append__.feast End-Insert
-		Insert_section MA._13_Lauds__.hierarchical__.modeofweek End-Insert
+		Insert_section CONS.MA_13_Lauds__.ModeOfWeek End-Insert
 		Insert_section CONS.MA_prayers End-Insert
 		Insert_section MA._13_Lauds__.stichologia__.sung__.for6_nocollapse End-Insert
 		Insert_section MA._13_Lauds__.oc__.s_1234as1234 End-Insert
@@ -77,11 +77,11 @@ Status Review
 			Insert_section LN.FervLitany_short_deacon_choir End-Insert
 			Insert_section LN.CompLitanyMA_deacon_choir End-Insert
 			Insert_section LN.hBowHeadsMA_deacon_choir End-Insert
-			Insert_section MA._18_End__.hierarchical__.wisdom123.part1 End-Insert
-			Insert_section MA._18_End__.hierarchical__.wisdom123.part2 End-Insert
-			Insert_section MA._18_End__.hierarchical__.wisdom123.part3 End-Insert
+			Insert_section MA._18_End__.wisdom123.part1 End-Insert
+			Insert_section MA._18_End__.wisdom123.part2 End-Insert
+			Insert_section MA._18_End__.wisdom123.part3 End-Insert
 		End-Section
-		Insert_section MA._20_Dismissal__.hierarchical__.nocommemoration End-Insert
+		Insert_section MA._20_Dismissal__.nocommemoration End-Insert
 	End-Section
 
 End-Template

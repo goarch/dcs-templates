@@ -82,7 +82,7 @@ Status NA
 		Insert_section MA._12_Exaposteilarion__.hierarchical__.me__.exap1_ End-Insert
 		Insert_section CONS.MA_12_Exaposteilarion__.append__.consecration End-Insert
 		Insert_section MA._13_Lauds__.hierarchical__.mode1 End-Insert
-		Insert_section CONS.MA_13_Lauds__.prayers End-Insert
+		Insert_section CONS.MA_prayers End-Insert
 		Insert_section MA._13_Lauds__.stichologia__.sung__.for6_nocollapse End-Insert
 		Insert_section MA._13_Lauds__.consecration__.p_123as123 End-Insert
 		Insert_section TI.s._00_saint_.mp End-Insert

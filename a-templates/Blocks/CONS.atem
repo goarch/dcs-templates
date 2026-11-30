@@ -2,13 +2,9 @@ Template CONS
 
 Status NA
 
-//	import da.*
-//	import oc.*
 	import me.*
-//	import eo.*
 	import tr.*
 	import pe.*
-//	import ty.*
 
 	import actors_gr_GR_cog.*
 	import dismissals_gr_GR_cog.*
@@ -911,7 +907,6 @@ Status NA
 			Insert_section Selector_Consecration.GodIsTheLord_modeoffeast End-Insert
 		End-Section
 	End-Section
-
 	Section MA_02_Kathisma1__
 		Section both__
 			Section consecration
@@ -1221,14 +1216,15 @@ Status NA
 			Insert_section Selector_Consecration.kontakion_feast End-Insert
 		End-Section
 	End-Section
-
 	Section MA_12_Exaposteilarion__
 		Section church_saint_and_consecration
-			Actor<ahi>sid ac.Hierarch<rubric>sid ru.InPlaceOfRightChoir</></>End-Actor
+			Para role brc_ma_exaposteilarion_actor sid misc.custcontent End-Para
+			Para role erc_ma_exaposteilarion_actor sid misc.custcontent End-Para
 			Insert_section Selector_Consecration.exaposteilarion_church_saint_and_consecration End-Insert
 		End-Section
 		Section celeb_saint
-			Actor<ahi>sid ac.Hierarch<rubric>sid ru.InPlaceOfRightChoir</></>End-Actor
+			Para role brc_ma_exaposteilarion_actor sid misc.custcontent End-Para
+			Para role erc_ma_exaposteilarion_actor sid misc.custcontent End-Para
 			Insert_section Selector_Consecration.exaposteilarion_celeb_saint End-Insert
 		End-Section
 		Section append__
@@ -1253,7 +1249,8 @@ Status NA
 			End-Section
 		End-Section
 		Section feast
-			Actor sid ac.Hierarch<rubric>sid ru.InPlaceOfRightChoir</>End-Actor
+			Para role brc_ma_exaposteilarion_actor sid misc.custcontent End-Para
+			Para role erc_ma_exaposteilarion_actor sid misc.custcontent End-Para
 			Insert_section Selector_Consecration.exaposteilarion_feast End-Insert
 		End-Section
 	End-Section
@@ -1310,21 +1307,11 @@ Status NA
 		Section ModeOfFeast
 			Insert_section Selector_Consecration.Lauds_hierarchical_modeoffeast End-Insert
 		End-Section
-		Section prayers
-			Rubric sid eu.consecration_gr_GR_cog.euMA.R001.rubric End-Rubric
-			Actor<ahi>sid ac.Hierarch</>End-Actor
-			Title<smallredbold>sid eu.consecration_gr_GR_cog.euCON.Key1001.title</>End-Title
-			Para role prayer<dhi>sid eu.consecration_gr_GR_cog.euCON.Key1001.text</>End-Para
-			Actor<ach>sid ac.Choir</>End-Actor
-			Dialog<dch>sid pr.res04.text</>End-Dialog
-			Actor<ahi>sid ac.Hierarch</>End-Actor
-			Title<smallredbold>sid eu.consecration_gr_GR_cog.euCON.Key1002.title</>End-Title
-			Para role prayer<dhi>sid eu.consecration_gr_GR_cog.euCON.Key1002.text</>End-Para
-			Actor<ach>sid ac.Choir</>End-Actor
-			Dialog<dch>sid pr.res04.text</>End-Dialog
-			Insert_section MA._13_Lauds__.hierarchical__.rubrics__.kairos_at_lauds End-Insert
-			Media sid eu.lichrysbasil_gr_GR_cog.euLI.Key1706h.text End-Media
-			Hymn sid eu.lichrysbasil_gr_GR_cog.euLI.Key1706h.text @ver media-off End-Hymn
+		Section ModeOfWeek
+			Insert_section MA.Lauds_ModeOfWeek.before_consecration End-Insert
+		End-Section
+		Section Mode4
+			Insert_section MA.Lauds_Mode4.before_consecration End-Insert
 		End-Section
 	End-Section
 	Section MA_prayers
