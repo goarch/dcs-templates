@@ -52,45 +52,33 @@ Status Final
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R004.rubric End-Title
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R014.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m1.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m1.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m1.d2_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m1.d2_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R015.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m1.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m1.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m1.d3_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m1.d3_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R016.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m1.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m1.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m1.d4_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m1.d4_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R017.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m1.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m1.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m1.d5_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m1.d5_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R018.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m1.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m1.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m1.d6_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m1.d6_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R019.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m1.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m1.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m1.d7_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m1.d7_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 		End-Section
 
@@ -100,45 +88,33 @@ Status Final
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R005.rubric End-Title
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R014.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m2.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m2.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m2.d2_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m2.d2_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R015.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m2.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m2.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m2.d3_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m2.d3_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R016.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m2.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m2.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m2.d4_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m2.d4_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R017.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m2.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m2.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m2.d5_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m2.d5_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R018.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m2.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m2.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m2.d6_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m2.d6_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R019.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m2.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m2.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m2.d7_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m2.d7_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 		End-Section
 
@@ -148,45 +124,33 @@ Status Final
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R006.rubric End-Title
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R014.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m3.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m3.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m3.d2_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m3.d2_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R015.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m3.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m3.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m3.d3_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m3.d3_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R016.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m3.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m3.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m3.d4_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m3.d4_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R017.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m3.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m3.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m3.d5_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m3.d5_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R018.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m3.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m3.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m3.d6_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m3.d6_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R019.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m3.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m3.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m3.d7_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m3.d7_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 		End-Section
 
@@ -196,45 +160,33 @@ Status Final
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R007.rubric End-Title
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R014.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m4.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m4.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m4.d2_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m4.d2_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R015.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m4.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m4.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m4.d3_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m4.d3_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R016.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m4.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m4.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m4.d4_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m4.d4_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R017.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m4.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m4.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m4.d5_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m4.d5_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R018.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m4.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m4.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m4.d6_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m4.d6_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R019.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m4.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m4.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m4.d7_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m4.d7_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 		End-Section
 
@@ -244,45 +196,33 @@ Status Final
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R008.rubric End-Title
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R014.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m5.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m5.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m5.d2_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m5.d2_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R015.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m5.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m5.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m5.d3_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m5.d3_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R016.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m5.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m5.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m5.d4_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m5.d4_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R017.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m5.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m5.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m5.d5_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m5.d5_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R018.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m5.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m5.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m5.d6_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m5.d6_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R019.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m5.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m5.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m5.d7_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m5.d7_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 		End-Section
 
@@ -292,45 +232,33 @@ Status Final
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R009.rubric End-Title
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R014.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m6.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m6.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m6.d2_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m6.d2_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R015.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m6.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m6.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m6.d3_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m6.d3_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R016.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m6.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m6.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m6.d4_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m6.d4_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R017.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m6.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m6.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m6.d5_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m6.d5_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R018.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m6.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m6.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m6.d6_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m6.d6_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R019.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m6.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m6.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m6.d7_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m6.d7_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 		End-Section
 
@@ -340,45 +268,33 @@ Status Final
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R010.rubric End-Title
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R014.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m7.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m7.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m7.d2_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m7.d2_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R015.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m7.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m7.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m7.d3_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m7.d3_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R016.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m7.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m7.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m7.d4_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m7.d4_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R017.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m7.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m7.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m7.d5_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m7.d5_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R018.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m7.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m7.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m7.d6_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m7.d6_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R019.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m7.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m7.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m7.d7_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m7.d7_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 		End-Section
 
@@ -388,45 +304,33 @@ Status Final
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R011.rubric End-Title
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R014.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m8.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m8.d2_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m8.d2_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m8.d2_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R015.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m8.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m8.d3_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m8.d3_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m8.d3_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R016.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m8.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m8.d4_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m8.d4_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m8.d4_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R017.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m8.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m8.d5_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m8.d5_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m8.d5_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R018.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m8.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m8.d6_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m8.d6_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m8.d6_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 			Title role desig sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R019.rubric End-Title
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R012.rubric</>End-Title
-			Media sid oc.m8.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text End-Media
 			Hymn sid oc.m8.d7_gr_GR_cog.ocVE.ApolTheotokionVM.text @ver media-off End-Hymn
 			Title<rubric>sid octoechos.rubrics_gr_GR_cog.ocTHEOTOKIA.R013.rubric</>End-Title
-			Media sid oc.m8.d7_gr_GR_cog.ocMA.ApolTheotokion.text End-Media
 			Hymn sid oc.m8.d7_gr_GR_cog.ocMA.ApolTheotokion.text @ver media-off End-Hymn
 		End-Section
 	End-Section
