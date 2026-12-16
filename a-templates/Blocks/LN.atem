@@ -74,7 +74,7 @@ Status NA
 			Dialog<dde>sid pr.pet01.text</>End-Dialog
 			Media sid eu.lichrysbasil_gr_GR_cog.euLI.MM.Key0200.text End-Media
 			Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-			Dialog<dde>sid pr.res01.text</>End-Dialog
+			Dialog<dch>sid pr.res01.text</>End-Dialog
 			Actor<ade>sid ac.Deacon</>End-Actor
 			Dialog<dde>sid pr.pet02.text</>End-Dialog
 			Dialog<dde>sid pr.pet03.text</>End-Dialog
@@ -179,7 +179,7 @@ Status NA
 			Media sid eu.lichrysbasil_gr_GR_cog.euLI.MM.Key0200.text End-Media
 			Dialog<dpr>sid pr.pet01.text</>End-Dialog
 			Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-			Dialog<dpr>sid pr.res01.text</>End-Dialog
+			Dialog<dch>sid pr.res01.text</>End-Dialog
 			Actor<apr>sid ac.Priest</>End-Actor
 			Dialog<dpr>sid pr.pet02.text</>End-Dialog
 			Dialog<dpr>sid pr.pet03.text</>End-Dialog
@@ -1041,7 +1041,7 @@ Status NA
 			Actor<ade>sid ac.Deacon</>End-Actor
 			Dialog<dde>sid pr.pet17.text</>End-Dialog
 			Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-			Dialog sid pr.res01.text<r>sid ru.Thrice</>End-Dialog
+			Dialog<dch>sid pr.res01.text<r>sid ru.Thrice</></>End-Dialog
 			Actor<ade>sid ac.Deacon</>End-Actor
 			Dialog<dde>sid pr.pet18.text</>End-Dialog
 		End-Section
@@ -1211,7 +1211,7 @@ Status NA
 			Actor<ade>sid ac.Deacon</>End-Actor
 			Dialog<dde>sid pr.pet17.text</>End-Dialog
 			Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-			Dialog sid pr.res01.text<r>sid ru.Thrice</>End-Dialog
+			Dialog<dch>sid pr.res01.text<r>sid ru.Thrice</></>End-Dialog
 			Actor<ade>sid ac.Deacon</>End-Actor
 			Dialog<dde>sid pr.pet18.text</>End-Dialog
 		End-Section
@@ -1495,7 +1495,7 @@ Status NA
 		Actor<apr>sid ac.Priest</>End-Actor
 		Dialog<dpr>sid pr.pet17.text</>End-Dialog
 		Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-		Dialog sid pr.res01.text<r>sid ru.Thrice</>End-Dialog
+		Dialog<dch>sid pr.res01.text<r>sid ru.Thrice</></>End-Dialog
 		Actor<apr>sid ac.Priest</>End-Actor
 		Dialog<dpr>sid pr.pet18.text</>End-Dialog
 		Dialog<dpr>sid pr.pet19Sa.text sid client_gr_GR_cog.cl.bishop1.name.petitionP</>End-Dialog
@@ -1504,19 +1504,19 @@ Status NA
 		Dialog<dpr>sid pr.pet23.text</>End-Dialog
 		Dialog<dpr>sid pr.exc11.text</>End-Dialog
 		Actor<ach>sid ac.Choir</>End-Actor
-		Dialog<dpr>sid pr.res04.text</>End-Dialog
+		Dialog<dch>sid pr.res04.text</>End-Dialog
 	End-Section
 	Section Litany_paraclesisend_priest_compact
 		Actor<apr>sid ac.Priest</>End-Actor
 		Dialog<dpr>sid pr.pet17.text</>End-Dialog
 		Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-		Dialog sid pr.res01.text<r>sid ru.Thrice</>End-Dialog
+		Dialog<dch>sid pr.res01.text<r>sid ru.Thrice</></>End-Dialog
 		Actor<apr>sid ac.Priest</>End-Actor
 		Dialog<dpr>sid pr.pet33.text</>End-Dialog
 		Dialog<dpr>sid pr.pet34.text</>End-Dialog
 		Dialog<dpr>sid pr.pet35.text sid pr.exc11a.text</>End-Dialog
 		Actor<ach>sid ac.Choir</>End-Actor
-		Dialog<dpr>sid pr.res04.text</>End-Dialog
+		Dialog<dch>sid pr.res04.text</>End-Dialog
 	End-Section
 	Section Litany_paraclesis_priest_parentheses
 		Actor<apr>sid ac.Priest</>End-Actor
@@ -1729,7 +1729,7 @@ Status NA
 			Dialog<dde>sid pr.sup99.text</>End-Dialog
 			Media sid ho.ho10_gr_GR_cog.hoVE.MM.LityKyrieEleison.text End-Media
 			Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-			Dialog sid pr.res01.text<r>sid ru.Thrice</>End-Dialog
+			Dialog<dch>sid pr.res01.text<r>sid ru.Thrice</></>End-Dialog
 			Actor<ade>sid ac.Deacon</>End-Actor
 			Dialog<dde>sid pr.pet18.text</>End-Dialog
 			Dialog<dde>sid pr.pet19Sa.text sid client_gr_GR_cog.cl.bishop1.name.petitionP</>End-Dialog
@@ -1739,15 +1739,15 @@ Status NA
 			Actor<apr>sid ac.Priest</>End-Actor
 			Dialog<dpr>sid pr.pet35.text sid pr.exc11a.text</>End-Dialog
 			Actor<ach>sid ac.Choir</>End-Actor
-			Dialog<dde>sid pr.res04.text</>End-Dialog
+			Dialog<dch>sid pr.res04.text</>End-Dialog
 			Actor<apr>sid ac.Priest</>End-Actor
 			Dialog<dpr>sid pr.pet31.text</>End-Dialog
 			Actor<ach>sid ac.Choir</>End-Actor
-			Dialog<dde>sid pr.res05.text</>End-Dialog
+			Dialog<dch>sid pr.res05.text</>End-Dialog
 			Actor<ade>sid ac.Deacon</>End-Actor
 			Dialog<dde>sid pr.pet32.text</>End-Dialog
 			Actor<ach>sid ac.Choir</>End-Actor
-			Dialog<dde>sid pr.res03.text</>End-Dialog
+			Dialog<dch>sid pr.res03.text</>End-Dialog
 		End-Section
 		Actor<apr>sid ac.Priest</>End-Actor
 		Para role dialogzero<dpr>sid pr.sup00a.text</>End-Para
@@ -2008,7 +2008,7 @@ Status NA
 			Dialog<dde>sid pr.sup99.text</>End-Dialog
 			Media sid ho.ho10_gr_GR_cog.hoVE.MM.LityKyrieEleison.text End-Media
 			Actor<ach>sid ac.Choir</>End-Actor
-			Dialog<dde>sid pr.res06.text</>End-Dialog
+			Dialog<dch>sid pr.res06.text</>End-Dialog
 			Dialog sid pr.res01.text<inr>sid ru.Forty</>End-Dialog
 			Dialog<dde>sid pr.res06.text</>End-Dialog
 			Actor<ade>sid ac.Deacon</>End-Actor
@@ -2022,7 +2022,7 @@ Status NA
 			Dialog<i>sid misc.parenthesis.open sid pr.res01.text<r>sid ru.Thrice</>sid misc.parenthesis.close</>End-Dialog
 			Dialog<dde>sid pr.petMonasteryLity02.text</>End-Dialog
 			Actor<ach>sid ac.Choir</>End-Actor
-			Dialog<dde>sid pr.res06.text</>End-Dialog
+			Dialog<dch>sid pr.res06.text</>End-Dialog
 			Dialog sid pr.res01.text<inr>sid ru.Forty</>End-Dialog
 			Dialog<dde>sid pr.res06.text</>End-Dialog
 			Rubric sid ru.LityLordHaveMercy101010103 End-Rubric
@@ -2101,15 +2101,15 @@ Status NA
 			Actor<apr>sid ac.Priest</>End-Actor
 			Dialog<dpr>sid pr.pet35.text sid pr.exc11a.text</>End-Dialog
 			Actor<ach>sid ac.Choir</>End-Actor
-			Dialog<dde>sid pr.res04.text</>End-Dialog
+			Dialog<dch>sid pr.res04.text</>End-Dialog
 			Actor<apr>sid ac.Priest</>End-Actor
 			Dialog<dpr>sid pr.pet31.text</>End-Dialog
 			Actor<ach>sid ac.Choir</>End-Actor
-			Dialog<dde>sid pr.res05.text</>End-Dialog
+			Dialog<dch>sid pr.res05.text</>End-Dialog
 			Actor<ade>sid ac.Deacon</>End-Actor
 			Dialog<dde>sid pr.pet32.text</>End-Dialog
 			Actor<ach>sid ac.Choir</>End-Actor
-			Dialog<dde>sid pr.res03.text</>End-Dialog
+			Dialog<dch>sid pr.res03.text</>End-Dialog
 		End-Section
 		Section litany_lity_part1_deacon_parentheses
 			Actor<ade>sid ac.Deacon</>End-Actor
@@ -2171,7 +2171,7 @@ Status NA
 			Media sid ho.ho10_gr_GR_cog.hoVE.MM.LityKyrieEleison.text End-Media
 			Dialog<dde>sid pr.pet17.text</>End-Dialog
 			Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-			Dialog sid pr.res01.text<r>sid ru.Thrice</>End-Dialog
+			Dialog<dch>sid pr.res01.text<r>sid ru.Thrice</></>End-Dialog
 			Actor<ade>sid ac.Deacon</>End-Actor
 			Dialog<dde>sid pr.pet18.text</>End-Dialog
 			Dialog<dde>sid pr.pet19Sa.text sid client_gr_GR_cog.cl.bishop1.name.petitionP</>End-Dialog
@@ -2181,15 +2181,15 @@ Status NA
 			Actor<ahi>sid ac.Hierarch</>End-Actor
 			Dialog<dde>sid pr.pet35.text sid pr.exc11a.text</>End-Dialog
 			Actor<ach>sid ac.Choir</>End-Actor
-			Dialog<dde>sid pr.res04.text</>End-Dialog
+			Dialog<dch>sid pr.res04.text</>End-Dialog
 			Actor<ahi>sid ac.Hierarch</>End-Actor
 			Dialog<dde>sid pr.pet31.text</>End-Dialog
 			Actor<ach>sid ac.Choir</>End-Actor
-			Dialog<dde>sid pr.res05.text</>End-Dialog
+			Dialog<dch>sid pr.res05.text</>End-Dialog
 			Actor<ade>sid ac.Deacon</>End-Actor
 			Dialog<dde>sid pr.pet32.text</>End-Dialog
 			Actor<ach>sid ac.Choir</>End-Actor
-			Dialog<dde>sid pr.res03.text</>End-Dialog
+			Dialog<dch>sid pr.res03.text</>End-Dialog
 		End-Section
 		Section hlitany_lity_part1_deacon_parentheses
 			Actor<ade>sid ac.Deacon</>End-Actor
@@ -2260,7 +2260,7 @@ Status NA
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid pr.pet25v.text</>End-Dialog
 		Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-		Dialog<dde>sid pr.res02.text</>End-Dialog
+		Dialog<dch>sid pr.res02.text</>End-Dialog
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid pr.pet26.text</>End-Dialog
 		Dialog<dde>sid pr.pet27.text</>End-Dialog
@@ -2343,7 +2343,7 @@ Status NA
 		Actor<apr>sid ac.Priest</>End-Actor
 		Dialog<dpr>sid pr.pet25m.text</>End-Dialog
 		Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-		Dialog<dpr>sid pr.res02.text</>End-Dialog
+		Dialog<dch>sid pr.res02.text</>End-Dialog
 		Actor<apr>sid ac.Priest</>End-Actor
 		Dialog<dpr>sid pr.pet26.text</>End-Dialog
 		Dialog<dpr>sid pr.pet27.text</>End-Dialog
@@ -2425,7 +2425,7 @@ Status NA
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid pr.pet25m.text</>End-Dialog
 		Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-		Dialog<dde>sid pr.res02.text</>End-Dialog
+		Dialog<dch>sid pr.res02.text</>End-Dialog
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid pr.pet26.text</>End-Dialog
 		Dialog<dde>sid pr.pet27.text</>End-Dialog
@@ -2510,7 +2510,7 @@ Status NA
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid pr.pet24.text</>End-Dialog
 		Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-		Dialog<dde>sid pr.res01.text</>End-Dialog
+		Dialog<dch>sid pr.res01.text</>End-Dialog
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1201.text</>End-Dialog
 		Dialog<dde>sid pr.pet04.text</>End-Dialog
@@ -2518,7 +2518,7 @@ Status NA
 		Dialog<dde>sid pr.pet12.text</>End-Dialog
 		Dialog<dde>sid pr.pet25m.text</>End-Dialog
 		Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-		Dialog<dde>sid pr.res02.text</>End-Dialog
+		Dialog<dch>sid pr.res02.text</>End-Dialog
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid pr.pet26.text</>End-Dialog
 		Dialog<dde>sid pr.pet27.text</>End-Dialog
@@ -2592,7 +2592,7 @@ Status NA
 		Para role dialogwithactor<dwach><actorwithdialog>sid ac.IL.Choir</>sid pr.res02.text</>End-Para
 		Dialog<dde>sid pr.pet25m.text</>End-Dialog
 		Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-		Dialog<dde>sid pr.res02.text</>End-Dialog
+		Dialog<dch>sid pr.res02.text</>End-Dialog
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid pr.pet26.text</>End-Dialog
 		Dialog<dde>sid pr.pet27.text</>End-Dialog
@@ -2646,7 +2646,7 @@ Status NA
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid pr.pet24v.text</>End-Dialog
 		Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-		Dialog<dde>sid pr.res01.text</>End-Dialog
+		Dialog<dch>sid pr.res01.text</>End-Dialog
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid eu.lipresanctified_gr_GR_cog.euPL.Key1101.text</>End-Dialog
 		Dialog<dde>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1403.text</>End-Dialog
@@ -2654,7 +2654,7 @@ Status NA
 		Dialog<dde>sid pr.pet12.text</>End-Dialog
 		Dialog<dde>sid pr.pet25v.text</>End-Dialog
 		Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-		Dialog<dde>sid pr.res02.text</>End-Dialog
+		Dialog<dch>sid pr.res02.text</>End-Dialog
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid pr.pet26.text</>End-Dialog
 		Dialog<dde>sid pr.pet27.text</>End-Dialog
@@ -3038,9 +3038,9 @@ Status NA
 		Dialog<ddepr>sid pr.pet00.text</>End-Dialog
 		Para role dialogwithactor<dwach><actorwithdialog>sid ac.IL.Choir</>sid pr.res01.text</>End-Para
 		Actor<aprhi>sid ac.sb.PrHi</>End-Actor
-		Dialog<dde>sid eu.funeral_gr_GR_cog.euFUN.Key0105.text</>End-Dialog
+		Dialog<dprhi>sid eu.funeral_gr_GR_cog.euFUN.Key0105.text</>End-Dialog
 		Actor<adepr>sid ac.sb.DePr</>End-Actor
-		Dialog<dde>sid pr.pet00.text</>End-Dialog
+		Dialog<ddepr>sid pr.pet00.text</>End-Dialog
 		Para role dialogwithactor<dwach><actorwithdialog>sid ac.IL.Choir</>sid pr.res01.text</>End-Para
 		Actor<aprhi>sid ac.sb.PrHi</>End-Actor
 		Dialog<dprhi>sid eu.funeral_gr_GR_cog.euFUN.Key0106.text</>End-Dialog
@@ -3232,7 +3232,7 @@ Status NA
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid pr.petCatechumens01.text</>End-Dialog
 		Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-		Dialog<dde>sid pr.res01.text</>End-Dialog
+		Dialog<dch>sid pr.res01.text</>End-Dialog
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid pr.petCatechumens02.text</>End-Dialog
 		Dialog<dde>sid pr.petCatechumens03.text</>End-Dialog
@@ -3334,7 +3334,7 @@ Status NA
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid pr.petCatechumens10.text sid pr.petCatechumens13.text sid pr.petCatechumens14.text</>End-Dialog
 		Actor<ach>sid ac.Choir<rubric>sid ru.AfterEachPetition</></>End-Actor
-		Dialog<dde>sid pr.res01.text</>End-Dialog
+		Dialog<dch>sid pr.res01.text</>End-Dialog
 		Actor<ade>sid ac.Deacon</>End-Actor
 		Dialog<dde>sid pr.petCatechumens15.text</>End-Dialog
 		Dialog<dde>sid pr.petCatechumens16.text</>End-Dialog
@@ -3405,7 +3405,7 @@ Status NA
 				Dialog<dde>sid pr.sup00.text sid client_gr_GR_cog.cl.saints.array01.text sid pr.sup15.text sid pr.sup99.text</>End-Dialog
 				Actor<ach>sid ac.Choir</>End-Actor
 				Media sid ho.ho10_gr_GR_cog.hoVE.MM.LityKyrieEleison.text End-Media
-				Dialog sid pr.res01.text<inr>sid ru.Thrice sid ru.Forty sid ru.Thrice</>End-Dialog
+				Dialog<dch>sid pr.res01.text<inr>sid ru.Thrice sid ru.Forty sid ru.Thrice</></>End-Dialog
 				Actor<ade>sid ac.Deacon</>End-Actor
 				Dialog<dde>sid pr.pet18.text</>End-Dialog
 				Dialog<i>sid misc.parenthesis.open sid pr.res01.text<r>sid ru.Thrice</>sid misc.parenthesis.close</>End-Dialog

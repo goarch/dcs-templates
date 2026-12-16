@@ -2376,11 +2376,11 @@ Para role ephi_rubric sid ruLI.Rubric_016a.text End-Para
 					Actor<ach>sid ac.Choir</>End-Actor
 					Dialog<dch>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1304.text</>End-Dialog
 					Actor<aprhi>sid ac.sb.PrHi</>End-Actor
-					Dialog<dpr>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1305.text</>End-Dialog
+					Dialog<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1305.text</>End-Dialog
 					Actor<ach>sid ac.Choir</>End-Actor
 					Dialog<dch>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1306.text</>End-Dialog
 					Actor<aprhi>sid ac.sb.PrHi</>End-Actor
-					Dialog<dpr>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1307.text</>End-Dialog
+					Dialog<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1307.text</>End-Dialog
 					Actor<ach>sid ac.Choir</>End-Actor
 					Dialog<dch>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1308.text</>End-Dialog
 					Actor<aprhi>sid ac.sb.PrHi<rubric>sid ru.InALowVoice</></>End-Actor
@@ -2419,17 +2419,17 @@ Para role ephi_rubric sid ruLI.Rubric_016a.text End-Para
 					Para role inaudible<ddebl>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1320.text</>End-Para
 					Para role inaudible<bnr><aprhi>sid ac.sb.PrHi</></>End-Para
 					Para role inaudible<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1321.basil.text</>End-Para
-					Para role inaudible<bnr><adepe>sid ac.sb.DePe</></>End-Para
-					Para role inaudible<ddepe>sid pr.res04.text</>End-Para
+					Para role inaudible<bnr><adepe>sid ac.sb.DePr</></>End-Para
+					Para role inaudible<ddepr>sid pr.res04.text</>End-Para
 					Para role inaudible<ddebl>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1322.text</>End-Para
 					Para role inaudible<bnr><aprhi>sid ac.sb.PrHi</></>End-Para
 					Para role inaudible<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1323.basil.text</>End-Para
-					Para role inaudible<bnr><adepe>sid ac.sb.DePe</></>End-Para
-					Para role inaudible<ddepe>sid pr.res04.text</>End-Para
+					Para role inaudible<bnr><adepr>sid ac.sb.DePr</></>End-Para
+					Para role inaudible<ddepr>sid pr.res04.text</>End-Para
 					Para role inaudible<ddebl>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1324.text</>End-Para
 					Para role inaudible<bnr><aprhi>sid ac.sb.PrHi</></>End-Para
 					Para role inaudible<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1325.basil.text</>End-Para
-					Para role inaudible<bnr><adepe>sid ac.sb.DePe</></>End-Para
+					Para role inaudible<bnr><adepr>sid ac.sb.DePr</></>End-Para
 					Para role inaudible<ddepr>sid pr.res10.text</>End-Para
 					Para role inaudible<bnr><aprhi>sid ac.sb.PrHi</></>End-Para
 					Para role inaudible<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1326.basil.text</>End-Para
@@ -2457,7 +2457,7 @@ Para role ephi_rubric sid ruLI.Rubric_016a.text End-Para
 					Section hierarch
 						Para role brc_li_diptychs sid misc.custcontent End-Para
 							Actor<aprcl>sid ac.sb.PrCl<rubric>sid ru.Aloud</></>End-Actor
-							Dialog<dpr>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1330a.text sid client_gr_GR_cog.cl.bishop1.name.commemoration sid eu.lichrysbasil_gr_GR_cog.euLI.Key1330b.text</>End-Dialog
+							Dialog<dprcl>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1330a.text sid client_gr_GR_cog.cl.bishop1.name.commemoration sid eu.lichrysbasil_gr_GR_cog.euLI.Key1330b.text</>End-Dialog
 							Para role dialogwithactor<dwach><actorwithdialog>sid ac.IL.Choir</>sid pr.res01.text</>End-Para
 						Para role erc_li_diptychs sid misc.custcontent End-Para
 					End-Section
@@ -2608,7 +2608,7 @@ Para role ephi_rubric sid ruLI.Rubric_059a.text End-Para
 					Para role inaudible<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1002.text</>End-Para
 Para role ephi_rubric sid ruLI.Rubric_060a.text End-Para
 					Actor<aprhi>sid ac.sb.PrHi<rubric>sid ru.Aloud</></>End-Actor
-					Dialog<dpr>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1003.text</>End-Dialog
+					Dialog<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1003.text</>End-Dialog
 Para role ephi_rubric sid ruLI.Rubric_062a.text End-Para
 					Para role dialogwithactor<dwach><actorwithdialog>sid ac.IL.Choir</>sid pr.res04.text</>End-Para
 					Title<smaller>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1100.title</>End-Title
@@ -2791,22 +2791,22 @@ Para role ephi_rubric sid ruLI.Rubric_124a.text End-Para
 Para role ephi_rubric sid ruLI.Rubric_125a.text End-Para
 					Para role actorinaudible<aprhi>sid ac.sb.PrHi<rubric>sid ru.InALowVoice</></>End-Para
 					Para role inaudible<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1321.text</>End-Para
-					Para role actorinaudible<adepe>sid ac.sb.DePe<rubric>sid ru.InALowVoice</></>End-Para
-					Para role inaudible<ddepe>sid pr.res04.text</>End-Para
+					Para role actorinaudible<adebl>sid ac.sb.DeBl<rubric>sid ru.InALowVoice</></>End-Para
+					Para role inaudible<ddepr>sid pr.res04.text</>End-Para
 Para role ephi_rubric sid ruLI.Rubric_126a.text End-Para
 					Para role inaudible<ddebl>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1322.text</>End-Para
 Para role ephi_rubric sid ruLI.Rubric_127a.text End-Para
 					Para role actorinaudible<aprhi>sid ac.sb.PrHi<rubric>sid ru.InALowVoice</></>End-Para
 					Para role inaudible<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1323.text</>End-Para
-					Para role actorinaudible<adepe>sid ac.sb.DePe<rubric>sid ru.InALowVoice</></>End-Para
-					Para role inaudible<ddepe>sid pr.res04.text</>End-Para
+					Para role actorinaudible<adebl>sid ac.sb.DeBl<rubric>sid ru.InALowVoice</></>End-Para
+					Para role inaudible<ddepr>sid pr.res04.text</>End-Para
 Para role ephi_rubric sid ruLI.Rubric_128a.text End-Para
 					Para role inaudible<ddebl>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1324.text</>End-Para
 Para role ephi_rubric sid ruLI.Rubric_129a.text End-Para
 					Para role actorinaudible<aprhi>sid ac.sb.PrHi<rubric>sid ru.InALowVoice</></>End-Para
 					Para role inaudible<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1325.text</>End-Para
-					Para role actorinaudible<adepe>sid ac.sb.DePe<rubric>sid ru.InALowVoice</></>End-Para
-					Para role inaudible<ddepe>sid pr.res10.text</>End-Para
+					Para role actorinaudible<adepr>sid ac.sb.DeBl<rubric>sid ru.InALowVoice</></>End-Para
+					Para role inaudible<ddepr>sid pr.res10.text</>End-Para
 Para role ephi_rubric sid ruLI.Rubric_130a.text End-Para
 					Para role actorinaudible<aprhi>sid ac.sb.PrHi<rubric>sid ru.InALowVoice</></>End-Para
 					Para role inaudible<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1326.text</>End-Para
@@ -2833,7 +2833,7 @@ Para role ephi_rubric sid ruLI.Rubric_134a.text End-Para
 Para role ephi_rubric sid ruLI.Rubric_135a.text End-Para
 						Para role brc_li_diptychs sid misc.custcontent End-Para
 							Actor<aprcl>sid ac.sb.PrCl<rubric>sid ru.Aloud</></>End-Actor
-							Dialog<dpr>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1330a.text sid client_gr_GR_cog.cl.bishop1.name.commemoration sid eu.lichrysbasil_gr_GR_cog.euLI.Key1330b.text</>End-Dialog
+							Dialog<dprcl>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1330a.text sid client_gr_GR_cog.cl.bishop1.name.commemoration sid eu.lichrysbasil_gr_GR_cog.euLI.Key1330b.text</>End-Dialog
 							Para role dialogwithactor<dwach><actorwithdialog>sid ac.IL.Choir</>sid pr.res01.text</>End-Para
 						Para role erc_li_diptychs sid misc.custcontent End-Para
 					End-Section
@@ -2893,7 +2893,7 @@ Para role ephi_note sid ruLI.Note_17a.text End-Para
 						Para role dialogwithactor<dwach><actorwithdialog>sid ac.IL.Choir</>sid pr.res03.text</>End-Para
 Para role ephi_rubric sid ruLI.Rubric_142a.text End-Para
 						Actor<aprhi>sid ac.sb.PrHi<rubric>sid ru.InALowVoice</></>End-Actor
-						Para role inaudible<dpr>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1405.text</>End-Para
+						Para role inaudible<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1405.text</>End-Para
 Para role ephi_rubric sid ruLI.Rubric_143a.text End-Para
 						Actor<apr>sid ac.Priest<rubric>sid ru.Aloud</></>End-Actor
 						Dialog<dpr>sid eu.lichrysbasil_gr_GR_cog.euLI.Key1406.text</>End-Dialog
@@ -6283,7 +6283,7 @@ Para role ephi_rubric sid ruLI.Rubric_024a.text End-Para
 			Dialog<dprhi>sid eu.lichrysbasil_gr_GR_cog.euLI.Key0601.text</>End-Dialog
 Para role ephi_rubric sid ruLI.Rubric_024b.text End-Para
 			Actor<aprhi>sid ac.sb.PrHi<rubric>sid ru.Aloud</></>End-Actor
-			Dialog<dpr>sid pr.exc05a.text</>End-Dialog
+			Dialog<dprhi>sid pr.exc05a.text</>End-Dialog
 Para role ephi_rubric sid ruLI.Rubric_025a.text End-Para
 			Actor<adepr>sid ac.sb.DePr</>End-Actor
 			Dialog<ddepr>sid pr.exc05b.text</>End-Dialog

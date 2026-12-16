@@ -262,7 +262,7 @@ Status NA
 			Actor<adepr>sid ac.sb.DePr</>End-Actor
 			Dialog<ddepr>sid eu.lichrysbasil_gr_GR_cog.euLI.Key0602.text</>End-Dialog
 Para role ephi_rubric sid ruLI.Rubric_028a.text End-Para
-			Para role actorinaudible<adepr>sid ac.sb.DeBl<rubric>sid ru.InALowVoice</></>End-Para
+			Para role actorinaudible<adebl>sid ac.sb.DeBl<rubric>sid ru.InALowVoice</></>End-Para
 			Para role inaudible<ddebl>sid pr.Command_bishop.text</>End-Para
 Para role ephi_rubric sid ruLI.Rubric_029a.text End-Para
 Para role ephi_rubric sid ruLI.Rubric_030a.text End-Para
