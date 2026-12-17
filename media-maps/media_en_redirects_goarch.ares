@@ -16345,7 +16345,7 @@ oc.m3.d1.ocMA.Lauds5.c1211.score.w.url.path = "/media/scores/dedes/en/oc/m3/d1/m
 oc.m3.d1.ocMA.Lauds5.c1211.score.b.arranger = "SDedes/"
 oc.m3.d1.ocMA.Lauds5.c1211.score.b.url.path = "/media/scores/dedes/en/oc/m3/d1/ma/b/lauds5.pdf"
 oc.m3.d1.ocMA.Lauds5.c1211.a1.singer = "SDedes/"
-oc.m3.d1.ocMA.Lauds5.c1211.a1.url.path = "/media/a/dedes/oc/m3/d1/ma/kathisma23.lauds5"
+oc.m3.d1.ocMA.Lauds5.c1211.a1.url.path = "/media/a/dedes/oc/m3/d1/ma/lauds5.mp3"
 //oc.m3.d1.ocMA.Lauds5.c1211.a1.singer = "SDorrance/"
 //oc.m3.d1.ocMA.Lauds5.c1211.a1.url.path = "/media/a/dorrance/oc/m3/d1/ma/lauds5h.mp3"
 
@@ -22435,7 +22435,7 @@ pe.d075.peVE.SticGlory.c1211.score.b.url.path = "/media/m/dedes/en/pe/d075/ve/b/
 pe.d075.peVE.SticBoth.c1211.score.w.arranger = "SDedes/"
 pe.d075.peVE.SticBoth.c1211.score.w.url.path = "/media/scores/dedes/en/oc/m5/d1/ve/w/stictheotokion.pdf"
 pe.d075.peVE.SticBoth.c1211.score.b.arranger = "SDedes/"
-pe.d075.peVE.SticBoth.c1211.score.b.url.path = "m/dedes/en/oc/m5/d1/ve/b/stictheotokion.pdf"
+pe.d075.peVE.SticBoth.c1211.score.b.url.path = "/media/scores/dedes/en/oc/m5/d1/ve/b/stictheotokion.pdf"
 //pe.d075.peVE.SticBoth.c1211.a1.singer = "SDedes/"
 //pe.d075.peVE.SticBoth.c1211.a1.url.path = "/media/a/en_public/oc/m5/d1/ve/stictheotokion.mp3"
 
