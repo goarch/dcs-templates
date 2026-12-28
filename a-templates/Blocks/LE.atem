@@ -300,7 +300,7 @@ Para role ephi_rubric sid ruLI.Rubric_035a.text End-Para
 				Insert_section LectionaryEpistleText.Epistle_Text End-Insert
 Para role ephi_rubric sid ruLI.Rubric_036a.text End-Para
 Para role ephi_note sid ruLI.Note_09a.text End-Para
-Insert_section LE.PrayerBeforeGospel End-Insert
+//Insert_section LE.PrayerBeforeGospel End-Insert
 Para role ephi_rubric sid ruLI.Rubric_043a.text End-Para
 				Actor<aprhi>sid ac.sb.PrHi</>End-Actor
 				Dialog<dprhi>sid pr.epi02.text</>End-Dialog
@@ -3334,7 +3334,7 @@ Para role ephi_rubric sid ruLI.Rubric_044a.text End-Para
 				Para role chant sid pr.Alleluia3.text End-Para
 				Rubric sid client_gr_GR_cog.cl.LI.R004.rubric End-Rubric
 			End-Section
-		//	Insert_section LE.PrayerBeforeGospel End-Insert
+			Insert_section LE.PrayerBeforeGospel End-Insert
 			Section lesson
 				//Insert_section LectionaryGospelTitle.Gospel_Title End-Insert
 Para role ephi_rubric sid ruLI.Rubric_045a.text End-Para

@@ -6226,6 +6226,7 @@ Status NA
 				Section lesson
 					Title role desig sid ti.Gospel End-Title
 					Title role smalldesig sid lectionaries_gr_GR_cog.lecLE.SaturdayBeforeEpiphany End-Title
+					Insert_section bk.ev.me.m12.dSatBE.liturgy.go_title End-Insert
 					Insert_section bk.ev.me.m12.dSatBE.liturgy.go_book End-Insert
 					Insert_section bk.ev.me.m12.dSatBE.liturgy.go_lesson End-Insert
 				End-Section
@@ -6362,6 +6363,7 @@ Status NA
 					Title role desig sid ti.Gospel End-Title
 					Insert_section Selector_PreTriodionWeekdaysLectionary.if_previously_skipped__.gospel__.sunday End-Insert
 					Insert_section bk.ev.mc.p2.Day_Sunday15.liturgy.go_title End-Insert
+					Insert_section bk.ev.mc.p2.Day_Sunday15.liturgy.go_book End-Insert
 					Insert_section bk.ev.mc.p2.Day_Sunday15.liturgy.go_lesson End-Insert
 				End-Section
 			End-Section
@@ -6373,6 +6375,7 @@ Status NA
 					Title role desig sid ti.Gospel End-Title
 					Insert_section Selector_PreTriodionWeekdaysLectionary.if_previously_skipped__.gospel__.sunday End-Insert
 					Insert_section bk.ev.mc.p2.Day_Sunday16.liturgy.go_title End-Insert
+					Insert_section bk.ev.mc.p2.Day_Sunday16.liturgy.go_book End-Insert
 					Insert_section bk.ev.mc.p2.Day_Sunday16.liturgy.go_lesson End-Insert
 				End-Section
 			End-Section
